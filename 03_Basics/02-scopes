@@ -1,0 +1,60 @@
+//var c = 300
+let a = 300
+if (true) {
+    let a = 10
+    const b = 20
+    // console.log("INNER: ", a); //local scope 
+
+}
+
+
+
+// console.log(a);
+// console.log(b);
+// console.log(c);
+
+
+function one() {    ///global scope
+    const username = "alzuni"
+
+    function two() {
+        const website = "geeksforgeeks"
+        console.log(username);  //accessing the global scope
+    }
+    // console.log(website); //accessing the inner scope
+
+    two()  //calling two function
+
+}
+
+// one()   //calling one function
+
+
+
+if (true) {    //nested loop scope under scope 
+    const username = "alzuni"
+    if (username === "alzuni") {
+        const website = "geeksforgreeks"
+        // console.log(username + website);
+    }
+    // console.log(website); //outside the scope
+}
+
+// console.log(username); //outside the scope
+
+
+// ++++++++++++++++++ interesting ++++++++++++++++++
+
+
+console.log(addone(5))
+
+function addone(num) { //1st syntax
+    return num + 1
+}
+
+
+
+addTwo(5)
+const addTwo = function (num) { //2nd syntax
+    return num + 2
+}

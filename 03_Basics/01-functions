@@ -1,0 +1,70 @@
+
+function sayMyName() {
+    console.log("A");
+    console.log("l");
+    console.log("Z");
+    console.log("U");
+    console.log("N");
+    console.log("I");
+}
+
+// sayMyName() //basic function syntax
+
+// function addTwoNumbers(number1, number2){
+//     console.log(number1 + number2);
+// }
+
+function addTwoNumbers(number1, number2) { //function with parameters
+
+    // let result = number1 + number2 1st way of writing this 
+    // return result
+    return number1 + number2 //2nd way of writting this
+}
+
+const result = addTwoNumbers(3, 5) //giving parameters
+
+// console.log("Result: ", result);
+
+
+function loginUserMessage(username = "zuni") {
+    if (!username) {
+        console.log("PLease enter a username");
+        return
+    }
+    return `${username} just logged in`
+}
+
+// console.log(loginUserMessage("alzuni"))
+// console.log(loginUserMessage("alzuni"))
+
+
+function calculateCartPrice(val1, val2, ...num1) { //... are called as used and rest operator
+    return num1
+}
+
+// console.log(calculateCartPrice(200, 400, 500, 2000))
+
+const user = {
+    username: "alzuni",
+    prices: 199
+}
+
+function handleObject(anyobject) { //any object will refer to the user as user is an object
+    console.log(`Username is ${anyobject.username} and price is ${anyobject.price}`);
+}
+
+// handleObject(user)
+handleObject({
+    username: "zuni",
+    price: 399
+})
+
+const myNewArray = [200, 400, 100, 600]
+
+function returnSecondValue(getArray) { //passing an array to the function as a parameter
+
+    return getArray[1] //1st index value of the array
+}
+
+// console.log(returnSecondValue(myNewArray));
+console.log(returnSecondValue([200, 400, 500, 1000]));
