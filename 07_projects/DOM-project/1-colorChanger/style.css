@@ -7,17 +7,31 @@ span {
 }
 
 .canvas {
-  margin: 100px auto 100px;
+  margin: 80px auto;
   width: 80%;
   text-align: center;
+}
+
+.color-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
 }
 
 .button {
   width: 100px;
   height: 100px;
-  border: solid black 2px;
+  border: 2px solid #000;
+  border-radius: 8px;
   display: inline-block;
   cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.button:hover {
+  transform: scale(1.05);
 }
 
 #grey {

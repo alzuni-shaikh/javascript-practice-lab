@@ -1,39 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Home</title>
+    <title>Alzuni's JS Project</title>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css?v=2" />
     <script type="module" src="script.js"></script>
   </head>
-  <body style="background-color: #212121; color: #fff">
-    <nav>
-      <a href="./index.html" aria-current="page">Home</a>
-      <a target="_blank" href="https://www.youtube.com/@chaiaurcode"
-        >Youtube channel</a
-      >
-    </nav>
-    <main>
-      <h1>Chai aur code</h1>
-      <div class="projects">
-        <a class="project-link" style="" href="./1-colorChanger/index.html"
-          >Project One - color Changer 🔥</a
-        >
-        <a class="project-link" href="./2-BMICalculator/index.html"
-          >Project Two - BMI Generator ⚖️</a
-        >
-        <a class="project-link" href="./3-DigitalClock/index.html"
-          >Project Three - Digital clock 😎</a
-        >
-        <a class="project-link" href="./4-GuessTheNumber/index.html"
-          >Project Four - Guess the number 🤔</a
-        >
-      </div>
+  <body class="dashboard">
+    <main class="dashboard-main">
+      <header class="dashboard-header">
+        <h1>Alzuni's JS Project</h1>
+        <p class="dashboard-subtitle">
+          Learning JavaScript, one project at a time.
+        </p>
+      </header>
+
+      <section class="projects-grid" aria-label="JavaScript Projects">
+        <a class="project-card" href="./1-colorChanger/index.html">
+          <div class="card-top">
+            <span class="project-number">PROJECT 01</span>
+            <span class="project-icon" aria-hidden="true">🎨</span>
+          </div>
+          <h2 class="project-title">Color Changer</h2>
+          <p class="project-desc">
+            Explore DOM events by changing the page background with different
+            colors.
+          </p>
+        </a>
+
+        <a class="project-card" href="./02-BMI-calculator/index.html">
+          <div class="card-top">
+            <span class="project-number">PROJECT 02</span>
+            <span class="project-icon" aria-hidden="true">⚖️</span>
+          </div>
+          <h2 class="project-title">BMI Calculator</h2>
+          <p class="project-desc">
+            Calculate Body Mass Index using height and weight.
+          </p>
+        </a>
+
+        <a class="project-card" href="./3-DigitalClock/index.html">
+          <div class="card-top">
+            <span class="project-number">PROJECT 03</span>
+            <span class="project-icon" aria-hidden="true">🕒</span>
+          </div>
+          <h2 class="project-title">Digital Clock</h2>
+          <p class="project-desc">
+            Display the current time dynamically using JavaScript.
+          </p>
+        </a>
+
+        <a class="project-card" href="./4-GuessTheNumber/index.html">
+          <div class="card-top">
+            <span class="project-number">PROJECT 04</span>
+            <span class="project-icon" aria-hidden="true">🎯</span>
+          </div>
+          <h2 class="project-title">Guess The Number</h2>
+          <p class="project-desc">
+            Play an interactive number guessing game using JavaScript.
+          </p>
+        </a>
+      </section>
     </main>
   </body>
 </html>

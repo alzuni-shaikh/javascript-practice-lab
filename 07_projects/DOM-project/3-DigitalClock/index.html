@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="../index.html">Home</a>
+    </nav>
+
+    <main class="clock-wrapper">
+      <section class="clock-card">
+        <h1>Your local time</h1>
+        <p class="clock-subtitle">Live local time updated every second.</p>
+        <div id="clock" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="backend.js"></script>
+  </body>
+</html>

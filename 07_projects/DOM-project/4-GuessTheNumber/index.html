@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="../index.html">Home</a>
+    </nav>
+
+    <main class="game-wrapper">
+      <section class="game-card">
+        <h1>Number Guessing Game</h1>
+        <p class="game-description">
+          Try and guess a random number between 1 and 100. You have 10 attempts
+          to guess the right number.
+        </p>
+
+        <form id="guessForm" class="guess-form" novalidate>
+          <label for="guessField" class="guess-label">Guess a number</label>
+          <input
+            type="number"
+            id="guessField"
+            class="guess-input"
+            min="1"
+            max="100"
+            placeholder="Enter 1 - 100"
+            autocomplete="off"
+          />
+          <button type="submit" id="subt" class="submit-btn">
+            Submit Guess
+          </button>
+        </form>
+
+        <div class="result-stats">
+          <p>
+            Previous Guesses:
+            <span id="previousGuesses" class="stat-value">None</span>
+          </p>
+          <p>
+            Guesses Remaining:
+            <span id="remainingAttempts" class="stat-value">10</span>
+          </p>
+        </div>
+
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+
+        <button type="button" id="newGameBtn" class="restart-btn" hidden>
+          New Game
+        </button>
+      </section>
+    </main>
+
+    <script src="backend.js"></script>
+  </body>
+</html>
